@@ -1,74 +1,37 @@
-# MyRealChoco (Kim Min Woo) | Backend Developer
+# MyRealChoco (Kim Min Woo)
 
-## 🚀 Projects
-1. 📢 <a href="https://github.com/jahee24/today-store">TodayStore</a><br/>
-: 사진을 업로드하면 멀티 플랫폼(인스타그램, 당근마켓, 네이버 플레이스) 맞춤형 홍보 콘텐츠 생성 및 최적화된 업로드 워크플로우 제공해주는 서비스
-> **Role:** Infra / BE | **Period:** 2026.02 ~ 2026.06 <br>
-> **My Stack:** GCP, Java, Spring Boot, JPA, PostgreSQL, Redis
-<br/>
+## About
 
-2. 🗨 <a href="https://github.com/MyRealChoco/Shirocord">Shirocord</a><br/>
-: Chzzk Open API를 기반으로 스트리머 방송 상태를 주기적으로 스캔하고,
-방송 ON/OFF 변화 등을 감지하여 Discord Webhook으로 실시간 알림을 전송하는 서버형 백엔드 시스템
-> **Role:** Solo Project (PM, BE) | **Period:** 2026.01 ~ 2026.03 <br>
-> **My Stack:** Java, Spring Boot, WebFlux, JPA, MySQL
-<br/>
-
-3. 🗓️ <a href="https://github.com/MyRealChoco/ArbeitMate">ArbeitMate</a><br/>
-: 알바생의 가용시간 기반 자동 근무표 생성 및 급여 계산을 지원하는 아르바이트 관리 시스템
-> **Role:** BE Lead | **Period:** 2025.11.01 ~ 2025.12.03 <br>
-> **My Stack:** Java, Spring Boot, JPA, MySQL, Firebase Auth, Docker
-<br/>
-
-4. 👁‍🗨 <a href="https://github.com/newjayyyy/check-mate/tree/deploy-backend">CheckMate</a><br/>
-: 공정 현장에서 활용 가능한 부품 불량 탐지 및 안전 장비 착용 여부 확인 시스템
-> **Role:** BE Lead / AI | **Period:** 2025.03 ~ 2025.06 <br>
-> **My Stack:** Java, Spring Boot, JPA, MySQL, AWS S3, FastAPI, Docker
-<br/>
-
-<hr/>
-
-## 🏆 Contest History
-- 2026 KGU 산학협력 AI‧SW 캡스톤디자인 경진대회 (심화 캡스톤 디자인): **최우수상**
-- 2025 KGU 산학협력 AI‧SW 캡스톤디자인 경진대회 (기초 캡스톤 디자인): **동상**
-
-<hr/>
-
-## 🧩 Activity
-- SW마에스트로 17기 (2026.04 ~ )
+- Backend Developer
+- SW마에스트로 17기 (2026.04 ~ 2026.12)
 - 경기대학교 컴퓨터공학전공 (2021.03 ~ )
 
-<hr/>
+## Projects
 
-## 🛠️ Tech Stack
-- **Languages**
-  - Java
-  - C/C++ (for Problem Solving)
-- **Backend**
-  - Spring / Spring Boot
-  - JPA
-  - H2, MySQL, PostgreSQL
+**[YRIS](https://github.com/fact-is-development-gets-healthy/yris-showcase)** · [yris.live](https://yris.live/landing)\
+본 회차까지만 보여 주는 스포일러 없는 애니메이션 가이드와, 같은 회차를 보는 사람들이 OTT 영상을 맞춰 보며 채팅하는 같이보기 서비스
 
-![Java](https://img.shields.io/badge/Java-007396.svg?&style=for-the-badge&logo=coffeescript&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F.svg?&style=for-the-badge&logo=Spring&logoColor=white)
-![SpringBoot](https://img.shields.io/badge/springboot-6DB33F.svg?&style=for-the-badge&logo=springboot&logoColor=white)
-![SpringSecurity](https://img.shields.io/badge/SpringSecurity-6DB33F.svg?&style=for-the-badge&logo=SpringSecurity&logoColor=white)
-<br/>
-![mysql](https://img.shields.io/badge/mysql-4479A1.svg?&style=for-the-badge&logo=MySQL&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![H2Database](https://img.shields.io/badge/H2_Database-09476B.svg?&style=for-the-badge&logo=H2Database&logoColor=white)
-<br/>
-![Google Cloud](https://img.shields.io/badge/GCP-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-![firebase](https://img.shields.io/badge/firebase-DD2C00.svg?&style=for-the-badge&logo=firebase&logoColor=white)
-![docker](https://img.shields.io/badge/docker-2496ED.svg?&style=for-the-badge&logo=docker&logoColor=white)
-![githubactions](https://img.shields.io/badge/github_actions-2088FF.svg?&style=for-the-badge&logo=githubactions&logoColor=white)
-![swagger](https://img.shields.io/badge/swagger-85EA2D.svg?&style=for-the-badge&logo=swagger&logoColor=white)
-<br/>
-![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)
+> **Role:** BE / AI / FE | **Period:** 2026.05 ~\
+> **My Stack:** Java, Spring Boot, Python, React, PostgreSQL(+pgvector), Redis, RabbitMQ, DynamoDB, AWS, Datadog
 
-<hr/>
+**[TodayStore](https://github.com/jahee24/today-store)**\
+사진을 올리면 인스타그램·당근마켓·네이버 플레이스에 맞춘 홍보 콘텐츠를 만들어 주는 서비스
 
-## 🔍 Problem Solving
-[![Solved.ac 프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=minwoo0629a)](https://solved.ac/profile/minwoo0629a)
+> **Role:** Infra / BE | **Period:** 2026.02 ~ 2026.06\
+> **My Stack:** GCP, Java, Spring Boot, JPA, PostgreSQL, Redis
+
+**[Shirocord](https://github.com/MyRealChoco/Shirocord)**\
+치지직 방송 상태 변화를 감지해 Discord로 실시간 알림을 보내는 서버
+
+> **Role:** Solo Project (PM, BE) | **Period:** 2026.01 ~ 2026.03\
+> **My Stack:** Java, Spring Boot, WebFlux, JPA, MySQL
+
+## Awards
+
+- SW마에스트로 17기 우수 프로젝트 · 우수자 (2026)
+- KGU 산학협력 AI·SW 캡스톤디자인 경진대회 최우수상 (2026, 심화)
+- KGU 산학협력 AI·SW 캡스톤디자인 경진대회 동상 (2025, 기초)
+
+## Problem Solving
+
+[![solved.ac 프로필](https://mazassumnida.wtf/api/v2/generate_badge?boj=minwoo0629a)](https://solved.ac/profile/minwoo0629a)
